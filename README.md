@@ -135,8 +135,7 @@ Titanic-Survival-Prediction/
 ```
 
 ## 🚀 How to Run This Project
-[Open the Titanic Jupyter Notebook](Titanic%20survival%20prediction/notebooks/titanic_survival_prediction.ipynb)
-
+[Open the Titanic Notebook](Titanic%20survival%20prediction/notebooks/Titanic_Survival_Prediction_Final.ipynb)
 1. Clone the repository:
 
    ```bash
