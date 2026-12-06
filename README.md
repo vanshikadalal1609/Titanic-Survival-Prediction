@@ -45,17 +45,13 @@ The project includes:
 
 ### Visualizations
 
-**1. Survival Distribution**
+![Survival Distribution](Titanic%20survival%20prediction/images/survival_distribution.png)
 
-![Survival Distribution](images/survival_distribution.png)
+![Survival by Gender](Titanic%20survival%20prediction/images/survival_by_gender.png)
 
-**2. Survival by Gender**
+![Correlation Heatmap](Titanic%20survival%20prediction/images/correlation_heatmap.png)
 
-![Survival by Gender](images/survival_by_gender.png)
-
-**3. Correlation Heatmap**
-
-![Correlation Heatmap](images/correlation_heatmap.png)
+![Model Comparison](Titanic%20survival%20prediction/images/model_comparison.png)
 
 ## ⚙️ Data Preprocessing
 
@@ -139,11 +135,12 @@ Titanic-Survival-Prediction/
 ```
 
 ## 🚀 How to Run This Project
+[Open the Titanic Jupyter Notebook](Titanic%20survival%20prediction/notebooks/titanic_survival_prediction.ipynb)
 
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/YOUR-USERNAME/Titanic-Survival-Prediction.git
+   git clone https://github.com/vanshikadalal1609/Titanic-Survival-Prediction.git
    ```
 
 2. Navigate to the project folder:
